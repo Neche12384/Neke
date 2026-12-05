@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Anniversary</title>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <h1 align="center">Happy Anniversary!!!</h1>
+    <p>You're probably wondering how the fuck I did this, But I'll tell you anyway so no more wondering. I started coding for money but then i remembered our anniversary was close so I decided I make this :3.
+            You mean more to me than anything else in this world, and I just wanted to show you how much I love you. I know this is not much but I hope you like it. I love you so much. I can't do really crazy shit like some other people do but I hope this is enough to show you how much I love you.
+            <button id="love-button" type="button">♥ Click me ♥</button>
+    </p>
+   <audio id="music" loop preload="auto">
+  <source src="our-song.mp3" type="audio/mpeg">
+</audio>
+
+<button id="music-button" type="button" aria-label="Play our song">
+  ♥ Play our song ♥
+</button>
+
+<nav class="feature-grid" aria-label="Anniversary memories">
+  <button class="feature-card" type="button" data-panel="photos-panel">
+    <span class="feature-icon" aria-hidden="true">♡</span>
+    <span>Pictures of her</span>
+  </button>
+
+  <button class="feature-card" type="button" data-panel="time-panel">
+    <span class="feature-icon" aria-hidden="true">∞</span>
+    <span>How long we’ve been together</span>
+  </button>
+
+  <button class="feature-card" type="button" data-panel="cake-panel">
+    <span class="feature-icon" aria-hidden="true">♡</span>
+    <span>A cake for you</span>
+  </button>
+</nav>
+
+<section id="photos-panel" class="feature-panel" hidden aria-label="Pictures of you">
+  <button class="close-panel" type="button" aria-label="Close">×</button>
+  <h2>Pictures of you</h2>
+  <div id="photo-gallery" aria-label="Pictures of her">
+    <img src="photos/her-1.jpg" alt="Her portrait 1" loading="lazy">
+    <img src="photos/her-2.png" alt="Her portrait 2" loading="lazy">
+    <img src="photos/her-3.png" alt="Her portrait 3" loading="lazy">
+  </div>
+</section>
+
+<section id="time-panel" class="feature-panel" hidden aria-label="How long we have been together">
+  <button class="close-panel" type="button" aria-label="Close">×</button>
+  <h2>How Long We’ve Been Together</h2>
+  <label for="start-date">Our anniversary date</label>
+  <input id="start-date" type="date" value="2025-12-26">
+  <div id="relationship-time" class="relationship-time">Counting our time together...</div>
+</section>
+
+<section id="cake-panel" class="feature-panel" hidden aria-label="A cake for you">
+  <button class="close-panel" type="button" aria-label="Close">×</button>
+  <h2>A Cake for You</h2>
+  <img class="cake-image" src="cake.jpg" alt="A decorated anniversary cake">
+  <p class="cake-caption">One slice for you, one slice for me.</p>
+</section>
+<p align="center">This took me a pretty long time to make, but I hope you like it!. You have been an absolute box of joy in my life and I hope you continue to be that box that I can know will always be there for me. I love you more than words can describe, to the moon and back my love for you is endless. Happy anniversary, Arya! </p>
+</body>
+</html>
